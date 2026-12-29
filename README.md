@@ -1,5 +1,4 @@
 # FPGA-4-bit-CPU
-# Lab-5-4-Bit-CPU
 
 **Verilog Digital Logic Lab | Sequential Circuits & FSM | 2026**  
 **Project:** 4-Bit CPU with Control Unit, ALU, Bus, Registers, and 7-Segment Output
